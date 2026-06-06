@@ -1,0 +1,18 @@
+[project]
+name = "dirfilteranalysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.1",
+    "opencv-python>=4.13.0.92",
+    "tensorflow[and-cuda]>=2.20.0",
+    "displaylib",
+    "regionlib",
+    "matplotlib>=3.10.9",
+]
+
+[tool.uv.sources]
+displaylib = { path = "../PyLibMK/DisplayLib", editable = true }
+regionlib = { path = "../PyLibMK/RegionLib", editable = true }
